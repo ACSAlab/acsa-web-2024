@@ -6,8 +6,8 @@ img: ./images/people/HaoXiaoyu.png # 头像链接
 
 year_enrollment: 2018       # 硕士入学年份，来计算硕士生几年级
 year_enrollment_PhD: 2021  # 博士入学年份，来计算博士生几年级
-year_graduation:        # 毕业年份，来判断是不是校友
-employment:           # 实验室毕业工作去向：e.g. 百度，MIT，中石化，公务员
+year_graduation: 2026        # 毕业年份，来判断是不是校友
+employment: ARM China           # 实验室毕业工作去向：e.g. 百度，MIT，中石化，公务员
 
 # social media
 googlescholar_url:         # googlescholar
